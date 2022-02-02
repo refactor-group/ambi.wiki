@@ -4,3 +4,21 @@
 
 **Topics**
 * Next steps for the project
+
+### What’s next for Ambi
+* Set up automatic test runs in a CI pipeline on GitHub
+  * These should run with each new commit pushed by anyone to the repo
+  * These should block merging if the tests don’t pass
+* Allow for the dashboard user to toggle between metric and imperial units (1 global user for now, not multi-user)
+* Consider how many sensor values should be read before the oldest values are truncated
+  * Implement new total sensor readings limit
+* Show dynamic labels for the X axis on the average temp/humidity charts
+  * These should show hour labels in reference to now
+* Allow for multiple sensor groups (e.g. different sensor group for different rooms)
+  * Refactor DB schema model
+  * Redesign dashboard to display multiple sensor groups (e.g. select a room to display)
+* Dockerize and make it easy to:
+  * Push an instance to a cloud server to run publicly (Azure, AWS, GCP, etc)
+  * Do local Docker development
+  * Carry out an evaluation of the best and simplest way to do this ([Docker Compose](https://docs.docker.com/compose/), [Rancher](https://rancher.com/docs/), [Microk8s](https://microk8s.io/), [Heroku](https://www.heroku.com/), other…)
+* Community design of a multi-user experience
