@@ -6,7 +6,7 @@ This is a running log of our weekly community meeting conversations, currently h
 * Next steps for the project
 
 ### What’s next for Ambi
-* Add command line parameter infrastructure to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
+* Add command line parameter functionality to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
 * Set up automatic test runs in a CI pipeline on GitHub
   * These should run with each new commit pushed by anyone to the repo
   * These should block merging if the tests don’t pass
