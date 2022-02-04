@@ -25,5 +25,6 @@ This is a running log of our weekly community meeting conversations, currently h
 * Community design of a multi-user experience
 
 ### Paragliding Use Case
+* Thinking through how offline sensor readings sync to the DB
 * Start incorporating paragliding sensor data into the backend DB
 * Experiment with different frontend visualizations
