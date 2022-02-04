@@ -23,3 +23,7 @@ This is a running log of our weekly community meeting conversations, currently h
   * Do local Docker development
   * Carry out an evaluation of the best and simplest way to do this ([Docker Compose](https://docs.docker.com/compose/), [Rancher](https://rancher.com/docs/), [Microk8s](https://microk8s.io/), [Heroku](https://www.heroku.com/), other…)
 * Community design of a multi-user experience
+
+### Paragliding Use Case
+* Start incorporating paragliding sensor data into the backend DB
+* Experiment with different frontend visualizations
