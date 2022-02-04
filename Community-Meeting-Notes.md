@@ -5,7 +5,7 @@ This is a running log of our weekly community meeting conversations, currently h
 **Topics**
 * Next steps for the project
 
-### What’s next for Ambi
+### What’s next for Ambi (ambient room condition use case)
 * [Michael Dunbar] Add command line parameter functionality to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
 * Set up automatic test runs in a CI pipeline on GitHub
   * These should run with each new commit pushed by anyone to the repo
