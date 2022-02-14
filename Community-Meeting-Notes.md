@@ -7,7 +7,7 @@ This is a running log of our weekly community meeting conversations, currently h
 
 ### What’s next for Ambi (ambient room condition use case)
 * [Michael Dunbar] Add command line parameter functionality to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
-* Set up automatic test runs in a CI pipeline on GitHub
+* [Chris Rees] Set up automatic test runs in a CI pipeline on GitHub
   * These should run with each new commit pushed by anyone to the repo
   * These should block merging if the tests don’t pass
 * Allow for the dashboard user to toggle between metric and imperial units (1 global user for now, not multi-user)
