@@ -1,5 +1,31 @@
 This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
+## February 24, 2022
+
+**Topics**
+ * Fixing outstanding Ambi bugs + next steps:
+   * [Dashboard doesn't show on empty DB](https://github.com/Jim-Hodapp-Coaching/ambi/issues/3)
+   * [Initial dashboard page load gets slow with 100k+ sensor readings in the DB](https://github.com/Jim-Hodapp-Coaching/ambi/issues/5)
+   * [Ambi dashboard view is missing a truthy case for displaying air_purity](https://github.com/Jim-Hodapp-Coaching/ambi/issues/7)
+ * Discuss new concept of picking a current singular growth focus for the community (e.g. what are high quality PR reviews?)
+
+***
+
+## February 17, 2022
+
+**Topics**
+ * Off for this week
+
+***
+
+## February 10, 2022
+
+**Topics**
+ * ESP32 WiFi PoC project work session
+
+***
+
+
 ## February 3, 2022
 
 **Topics**
