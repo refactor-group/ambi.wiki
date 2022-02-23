@@ -32,7 +32,7 @@ This is a running log of our weekly community meeting conversations, currently h
 * Next steps for the project
 
 ### What’s next for Ambi (ambient room condition use case)
-* [Michael Dunbar] Add command line parameter functionality to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
+* Add command line parameter functionality to [ambi_mock_client](https://github.com/Jim-Hodapp-Coaching/ambi_mock_client)
 * [Chris Rees] Set up automatic test runs in a CI pipeline on GitHub
   * These should run with each new commit pushed by anyone to the repo
   * These should block merging if the tests don’t pass
@@ -41,7 +41,7 @@ This is a running log of our weekly community meeting conversations, currently h
   * Implement new total sensor readings limit
 * Show dynamic labels for the X axis on the average temp/humidity charts
   * These should show hour labels in reference to now
-* Allow for multiple sensor groups (e.g. different sensor group for different rooms)
+* [Caleb] Allow for multiple sensor groups (e.g. different sensor group for different rooms)
   * Refactor DB schema model
   * Redesign dashboard to display multiple sensor groups (e.g. select a room to display)
 * Dockerize and make it easy to:
