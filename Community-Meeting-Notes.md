@@ -9,8 +9,9 @@ This is a running log of our weekly community meeting conversations, currently h
    * [Ambi dashboard view is missing a truthy case for displaying air_purity](https://github.com/Jim-Hodapp-Coaching/ambi/issues/7)
  * Discuss new concept of picking a current singular growth focus for the community (e.g. what are high quality PR reviews?)
 
-###Discussion
+### Discussion
    * Caleb: suggestion to add a notice to our future community code-of-conduct that says each person who signs will allow the community to relicense the code if it ever becomes necessary to (e.g. BSD + Patent license becomes legally invalidated somehow)
+   * Look at Ockam's community to see how they automatically use a first PR to sign their contributor code-of-conduct
 
 ***
 
