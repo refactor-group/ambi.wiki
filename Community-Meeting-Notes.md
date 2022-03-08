@@ -1,5 +1,11 @@
 This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
+## March 10, 2022
+
+**Topics**
+ * Joe finishing a PR that allows Ambi to handle and respond to invalid POST requests [(Issue 6)](https://github.com/Jim-Hodapp-Coaching/ambi/issues/6)
+ * Chris taking on design and implementation of a CI system for the Ambi repo [(Issue 14)](https://github.com/Jim-Hodapp-Coaching/ambi/issues/14)
+
 ## February 24, 2022
 
 **Topics**
