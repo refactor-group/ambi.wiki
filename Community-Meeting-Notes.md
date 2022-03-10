@@ -1,4 +1,4 @@
-This is a running log of our weekly community meeting conversations, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
+This is a running log of our weekly community meeting conversations and covers what the community is currently focused on, currently held every Thursday evening at 7 PM US CST. The latest meeting notes should always be listed first (reverse chronological order).
 
 ## March 10, 2022
 
