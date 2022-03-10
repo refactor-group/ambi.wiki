@@ -4,7 +4,7 @@ This is a running log of our weekly community meeting conversations, currently h
 
 **Topics**
  * Joe finishing a PR that allows Ambi to handle and respond to invalid POST requests [(Issue 6)](https://github.com/Jim-Hodapp-Coaching/ambi/issues/6)
- * Chris taking on design and implementation of a CI system for the Ambi repo [(Issue 14)](https://github.com/Jim-Hodapp-Coaching/ambi/issues/14) -> [Pull request from Chris that adds `mix format` as a git pre-commit hook](https://github.com/Jim-Hodapp-Coaching/ambi/pull/15)
+ * Chris taking on design and implementation of a CI system for the Ambi repo [(Part of Issue 14)](https://github.com/Jim-Hodapp-Coaching/ambi/issues/14) -> [Pull request from Chris that adds `mix format` as a git pre-commit hook](https://github.com/Jim-Hodapp-Coaching/ambi/pull/15)
 
 ## February 24, 2022
 
